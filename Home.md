@@ -13,3 +13,6 @@ solar_data_predict: hold the variable to predict
 visualisation_solar: separate the aditional observation from the measurement of solar stations 
 
 means: means of observation per solar stations (visualisation solar)
+
+analysis: function for custom summary data table 
+solar_analysed: custom summary table for the visualisation solar table
